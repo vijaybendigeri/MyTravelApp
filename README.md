@@ -8,6 +8,17 @@ The starter app for the [AI Developers Workshop](https://shashankbl.github.io/ai
 
 ---
 
+## What's built in this fork
+
+Vijay Bendigeri's version, built at the workshop with an AI coding assistant, on top of the starter app by [Shashank Bangalore Lakshman](https://github.com/shashankbl/ai-app-starter):
+
+- **M1, trip form to itinerary:** Gemini returns a day-by-day plan as structured output, checked with a Zod schema ([spec](docs/specs/m1-trip-itinerary.md))
+- **M2, follow-up chat:** streaming answers about the plan on screen ([spec](docs/specs/m2-trip-chat.md))
+
+It's a prototype that uses one AI agent. Specialist agents and live data aren't built here.
+
+---
+
 ## Before you start
 
 You need the tools from the workshop **Setup Guide**:

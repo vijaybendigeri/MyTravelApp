@@ -1,5 +1,6 @@
 import { JokeButton } from "@/components/joke-button";
 import { Rangoli } from "@/components/rangoli";
+import { TripPlanner } from "@/components/trip-planner";
 
 type ChangelogEntry = {
   milestone: string;
@@ -9,6 +10,25 @@ type ChangelogEntry = {
 
 // Newest first. Add an entry here each time you finish a milestone.
 const changelog: ChangelogEntry[] = [
+  {
+    milestone: "M2",
+    title: "Follow-up chat about your trip",
+    changes: [
+      "Chat box under the itinerary for follow-up questions",
+      "Answers stream in word by word and refer to your days",
+      "A new trip starts a fresh chat",
+    ],
+  },
+  {
+    milestone: "M1",
+    title: "Trip form and day-by-day itinerary",
+    changes: [
+      "Trip form: region, month, days, travelers, budget and interests",
+      "Gemini returns a structured itinerary, checked with a Zod schema",
+      "Each day shown as a card with travel, plans and an estimated cost",
+      "Travel tips for the trip",
+    ],
+  },
   {
     milestone: "M0",
     title: "Placeholder app live",
@@ -33,7 +53,7 @@ export default function Home() {
         <Rangoli className="absolute -right-20 -top-20 w-52 opacity-15 sm:-right-28 sm:-top-28 sm:w-80" />
       </div>
 
-      <div className="relative w-full max-w-xl text-center">
+      <div className="relative w-full max-w-3xl text-center">
         <p className="text-sm font-medium uppercase tracking-widest text-amber-300">
           AI Developers Workshop
         </p>
@@ -43,9 +63,7 @@ export default function Home() {
         <p className="mt-4 text-lg text-white/75">
           A multi-agent assistant that plans realistic trips across India.
         </p>
-        <p className="mt-10 inline-block rounded-full border border-white/25 bg-white/10 px-5 py-2 text-sm backdrop-blur-sm">
-          Coming soon: your trip planner
-        </p>
+        <TripPlanner />
 
         <JokeButton />
 
